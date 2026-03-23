@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="elizabethcornejo@liceovvh.cl   randycortinez@liceovvh.cl">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="static/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <title>Evaluacion</title>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">🎸 BioMusic</a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#rock">Rock</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#pop">Pop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#urbano">Urbano</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-music text-center text-white">
+        <div class="container">
+            <h1 class="display-3 fw-bold">Historia de la Música</h1>
+            <p class="lead">Explora las biografías de los artistas más influyentes.</p>
+            <div class="row justify-content-center mt-4">
+                <div class="col-md-6">
+                    <input type="text" id="buscador" class="form-control form-control-lg"
+                        placeholder="Busca un artista...">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container my-5">
+        <h2 id="rock" class="seccion-titulo">Leyendas del Rock</h2>
+        <div class="row g-4" id="contenedor-rock">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm artist-card">
+                    <img src="static/images/freddie_mercury.png" class="card-img-top" alt="Freddie Mercury">
+                    <div class="card-body">
+                        <h4 class="card-title">Freddie Mercury</h4>
+                        <p class="card-text">Vocalista de Queen y una de las voces más prodigiosas del siglo XX.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm artist-card">
+                    <img src="static/images/gustavo_cerati.png" class="card-img-top" alt="Gustavo Cerati">
+                    <div class="card-body">
+                        <h4 class="card-title">Gustavo Cerati</h4>
+                        <p class="card-text">Líder de Soda Stereo y pilar fundamental del rock en español.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm artist-card">
+                    <img src="static/images/kurt_cobain.png" class="card-img-top" alt="Kurt Cobain">
+                    <div class="card-body">
+                        <h4 class="card-title">Kurt Cobain</h4>
+                        <p class="card-text">Icono del grunge y voz de la generación X con la banda Nirvana.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h2 id="pop" class="seccion-titulo mt-5">Iconos del Pop</h2>
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="card shadow-sm artist-card">
+                    <div class="row g-0">
+                        <div class="col-4">
+                            <img src="static/images/michael_jackson.png" class="img-fluid h-100"
+                                style="object-fit: cover;">
+                        </div>
+                        <div class="col-8">
+                            <div class="card-body">
+                                <h5>Michael Jackson</h5>
+                                <p class="small">El artista más premiado de la historia y creador del álbum Thriller.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card shadow-sm artist-card">
+                    <div class="row g-0">
+                        <div class="col-4">
+                            <img src="static/images/dua_lipa.png" class="img-fluid h-100" style="object-fit: cover;">
+                        </div>
+                        <div class="col-8">
+                            <div class="card-body">
+                                <h5>Dua Lipa</h5>
+                                <p class="small">Líder del pop contemporáneo con éxitos como "Levitating".</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#rock">Rock</a></li>
+                <li class="nav-item"><a class="nav-link" href="#pop">Pop</a></li>
+                <li class="nav-item"><a class="nav-link" href="#chile">Urbano Chile</a></li>
+                <li class="nav-item"><a class="nav-link" href="#urbano">Internacional</a></li>
+            </ul>
+        </div>
+        <h2 id="chile" class="seccion-titulo mt-5">Urbano Chileno 🇨🇱</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm artist-card border-warning">
+                    <img src="static/images/crismjfinal.png"
+                        class="card-img-top" alt="Cris MJ">
+                    <div class="card-body text-center">
+                        <span class="badge bg-warning text-dark mb-2">Más Escuchado</span>
+                        <h4 class="card-title">Cris MJ</h4>
+                        <p class="card-text">El "Más que suena". Hizo historia con 'Una Noche en Medellín' y ha
+                            posicionado el reggaetón chileno en los charts globales de Spotify.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm artist-card border-warning">
+                    <img src="static/images/pailitaElCasti.png"
+                        class="card-img-top" alt="Pailita">
+                    <div class="card-body text-center">
+                        <span class="badge bg-warning text-dark mb-2">Referente</span>
+                        <h4 class="card-title">Pailita</h4>
+                        <p class="card-text">Originario de Punta Arenas, destaca por su versatilidad y letras que
+                            conectan con la realidad social, siendo un ídolo de masas en el país.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm artist-card border-warning">
+                    <img src="static/images/poli.png"
+                        class="card-img-top" alt="Polimá Westcoast">
+                    <div class="card-body text-center">
+                        <span class="badge bg-warning text-dark mb-2">Innovador</span>
+                        <h4 class="card-title">Polimá Westcoast</h4>
+                        <p class="card-text">Conocido por el éxito mundial 'Ultra Solo'. Ha fusionado el trap con
+                            sonidos melódicos y vanguardistas, llevando el género a otro nivel.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <p>Evaluación de pagina web. | 4to Año © 2026</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="static/js/script.js"></script>
+</body>
+
+</html>

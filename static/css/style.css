@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+/* Estilos personalizados */
+
+body {
+    background-color: #f0f2f5;
+    scroll-behavior: smooth;
+    /* Hace que el salto a las secciones sea suave */
+}
+
+.hero-music {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=1200');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+    margin-bottom: 50px;
+}
+
+.seccion-titulo {
+    font-weight: bold;
+    color: #1a1a1a;
+    border-left: 6px solid #0d6efd;
+    padding-left: 15px;
+    margin-bottom: 30px;
+}
+
+.artist-card {
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.artist-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+footer {
+    border-top: 5px solid #0d6efd;
+}
